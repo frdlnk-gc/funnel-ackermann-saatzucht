@@ -1,0 +1,151 @@
+{
+ "firma": "Ackermann Saatzucht",
+ "stelle": "Züchtungsassistenz (m/w/d)",
+ "ort": "Irlbach",
+ "plz": "94342",
+ "branche": "landwirtschaft",
+ "stelle_id": 1574,
+ "farbe_primary": "#212121",
+ "farbe_secondary": "#FECC00",
+ "region_badge": "Irlbach & Umgebung",
+ "benefit_top": "Perspektive bis zur Teamleitung",
+ "benefits": [
+  "Die Perspektive, dich bis zur Teamleitung in der Saatzucht weiterzuentwickeln",
+  "Abwechslungsreiche, unbefristete Stelle in einem engagierten Team",
+  "Jahresprämie",
+  "Kurzer Freitag",
+  "Betriebliche Altersvorsorge",
+  "Jobrad-Leasing und Firmenhandy",
+  "Kostenübernahme für berufliche Zertifizierungen",
+  "Flache Hierarchien",
+  "Region mit hohem Freizeitwert: Donau und Bayerischer Wald vor der Tür, München und die Alpen gut erreichbar"
+ ],
+ "aufgaben": [
+  "Du verantwortest Versuche in unterschiedlichen Kulturarten, von der Planung bis zur Aufbereitung des Saatguts",
+  "Gemeinsam mit unseren Züchtern beobachtest und bonitierst du die Versuche auf den Versuchsfeldern",
+  "Nach der Ernte wertest du die Versuchsdaten aus und versendest Versuchssaatgut und Qualitätsmuster",
+  "Du entwickelst Versuchstechnik und Abläufe weiter, bringst eigene Ideen ein und koordinierst die Arbeit im Versuchsteam"
+ ],
+ "anforderung": "Du hast eine abgeschlossene Ausbildung oder ein Studium (ATA, PT, FH, BSc) im Agrar- oder Züchtungsbereich und bringst Erfahrung im Feldversuchswesen mit. Du begeisterst dich für Pflanzenzüchtung, in der Praxis wie in der Theorie, und arbeitest zuverlässig, selbstständig und gern im Team. Wünschenswert: Führerschein Klasse B/L und gute Deutschkenntnisse. Start zum nächstmöglichen Zeitpunkt.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "ATA / Pflanzentechnologe",
+   "icon": "🧪",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung im Feldversuchswesen",
+     "icon": "📋"
+    },
+    {
+     "label": "Erfahrung in der Pflanzenzüchtung",
+     "icon": "🌾"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Agrar-Studium (FH / BSc)",
+   "icon": "🎓",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung im Feldversuchswesen",
+     "icon": "📋"
+    },
+    {
+     "label": "Erfahrung in der Pflanzenzüchtung",
+     "icon": "🌾"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Andere Agrar-Ausbildung",
+   "icon": "🚜",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung im Feldversuchswesen",
+     "icon": "📋"
+    },
+    {
+     "label": "Erfahrung in der Pflanzenzüchtung",
+     "icon": "🌾"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, B und L",
+   "icon": "🚜"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1903",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "30",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Ackermann Saatzucht in Irlbach steht seit über 100 Jahren für Innovation in der Pflanzenzüchtung. Im traditionsreichen, international ausgerichteten Unternehmen arbeitest du direkt an Züchtung und Produktentwicklung mit, eingebunden in ein internationales Züchtungsprogramm und mit echten Entwicklungs- und Aufstiegsmöglichkeiten."
+ },
+ "kunde_tab": "160 Ackermann Saatzucht",
+ "quelle": "https://ackermann-saatzucht.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-feld.jpg",
+ "bilder": [
+  "img/portal/lp-01-bonitur.jpg",
+  "img/portal/lp-02-gewaechshaus.jpg",
+  "img/portal/lp-03-versuchsfelder.jpg",
+  "img/portal/lp-04-labor.jpg",
+  "img/portal/lp-05-soja.jpg",
+  "img/portal/lp-06-team.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Irlbach (94342)"
+ },
+ "meta_geo": [
+  "Marienhofstraße 13, 94342 Irlbach"
+ ]
+}
