@@ -387,7 +387,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 16px 34px;t
         <h3>Deine Aufgaben</h3>
         <ul class="job-list">
       <li>Du verantwortest Versuche in unterschiedlichen Kulturarten, von der Planung bis zur Aufbereitung des Saatguts</li>
-      <li>Gemeinsam mit unseren Züchtern beobachtest und bonitierst du die Versuche auf den Versuchsfeldern</li>
+      <li>Gemeinsam mit unseren Züchtern (m/w/d) beobachtest und bonitierst du die Versuche auf den Versuchsfeldern</li>
       <li>Nach der Ernte wertest du die Versuchsdaten aus und versendest Versuchssaatgut und Qualitätsmuster</li>
       <li>Du entwickelst Versuchstechnik und Abläufe weiter, bringst eigene Ideen ein und koordinierst die Arbeit im Versuchsteam</li>
         </ul>
@@ -610,7 +610,7 @@ function gcMultiMore(b){var d=b.nextElementSibling,o=d.hasAttribute('hidden');if
 var MULTI_CONSENT_VERSION = '2026-09-07';
 var FACHRICHTUNGEN = [{"label": "ATA / Pflanzentechnologe", "icon": "🧪", "qualifikationen": [{"label": "Erfahrung im Feldversuchswesen", "icon": "📋"}, {"label": "Erfahrung in der Pflanzenzüchtung", "icon": "🌾"}, {"label": "Noch wenig Berufserfahrung", "icon": "🌱"}]}, {"label": "Agrar-Studium (FH / BSc)", "icon": "🎓", "qualifikationen": [{"label": "Erfahrung im Feldversuchswesen", "icon": "📋"}, {"label": "Erfahrung in der Pflanzenzüchtung", "icon": "🌾"}, {"label": "Noch wenig Berufserfahrung", "icon": "🌱"}]}, {"label": "Andere Agrar-Ausbildung", "icon": "🚜", "qualifikationen": [{"label": "Erfahrung im Feldversuchswesen", "icon": "📋"}, {"label": "Erfahrung in der Pflanzenzüchtung", "icon": "🌾"}, {"label": "Noch wenig Berufserfahrung", "icon": "🌱"}]}, {"label": "Anderer Bereich", "icon": "🔄", "qualifikationen": [{"label": "Ausbildung in anderem Beruf", "icon": "📘"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Noch keine Berufserfahrung", "icon": "🎒"}]}];
 var STELLEN = [];   /* >1 Eintrag = kombinierte Kampagne: Stellen-Auswahl als Frage 1 */
-var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄"}];
+var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅", "anzeige": "Meister / Techniker (m/w/d)"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄", "anzeige": "Quereinsteiger (m/w/d)"}];
 var FUEHRERSCHEIN = [{"label": "Ja, Klasse B", "icon": "🚗"}, {"label": "Ja, B und L", "icon": "🚜"}, {"label": "Nein", "icon": "❌"}];
 var ZUSATZ = {"verfuegbarkeit": [{"label": "Sofort", "icon": "⚡"}, {"label": "Innerhalb von 4 Wochen", "icon": "📅"}, {"label": "In 1–3 Monaten", "icon": "🗓️"}, {"label": "Muss ich klären", "icon": "🤔"}], "situation": [{"label": "In Festanstellung", "icon": "💼"}, {"label": "Arbeitssuchend", "icon": "🔍"}, {"label": "In Ausbildung / Umschulung", "icon": "🎓"}, {"label": "Selbstständig", "icon": "🛠️"}]};
 
@@ -771,7 +771,7 @@ function renderOptions(boxId, list, field){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="check"></span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });
@@ -804,7 +804,7 @@ function renderQualiFor(fachLabel){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="arr">→</span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });
